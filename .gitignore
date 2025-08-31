@@ -1,12 +1,21 @@
 # Entorno virtual de Python
-wa_zammad_fastapi/venv/
-wa_zammad_fastapi/.env
-wa_zammad_fastapi/__pycache__/
-wa_zammad_fastapi/*.pyc
-wa_zammad_fastapi/*.log
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 .Python
 # Archivos de configuración de VSCode
 .vscode/
 # Archivos de sistema
 .DS_Store
 Thumbs.db
+# Archivos de logs
+*.log
+
+wa_zammad_fastapi/venv/
+wa_zammad_fastapi/.env
+wa_zammad_fastapi/__pycache__/
+wa_zammad_fastapi/*.pyc
+wa_zammad_fastapi/*.log
